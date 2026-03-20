@@ -59,12 +59,3 @@ button:hover{
     transform: scale(1.05);
     color: rgb(49, 48, 47);
 }
-/*.title{
-    text-align: center;
-    color: rgb(245, 245, 245);
-    font-size: 36px;
-    margin-bottom: 10px;
-    text-decoration: underline;
-    text-shadow: #908bd8 2px 2px 4px;
-    margin-top: 20px;
-}
